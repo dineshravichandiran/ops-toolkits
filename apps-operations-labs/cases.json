@@ -1,0 +1,9 @@
+[
+ {"id":"A","state":"scheduled","due_in":30},
+ {"id":"B","state":"waiting","output":false,"worker_online":true,"arrivals":120,"completed":80,"oldest_age":19},
+ {"id":"C","state":"waiting","output":false,"worker_online":true,"arrivals":15,"completed":0,"oldest_age":36},
+ {"id":"D","state":"waiting","output":false,"worker_online":false},
+ {"id":"E","state":"failed","output":true},
+ {"id":"F","state":"failed","output":false},
+ {"id":"G","state":"waiting","output":false}
+]
