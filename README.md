@@ -104,3 +104,8 @@ project: `curl` and optionally `jq` (deploy-validator, upgrade-preflight);
 Postgres integration tests); `xmllint` and, for the PowerShell
 implementation, PowerShell 7+ (webserver-config-audit). See each project's
 own README for full detail.
+
+
+## [Application operations labs](apps-operations-labs/)
+
+Two reproducible, offline demonstrations for application support: Git configuration rollback across simulated nodes and read-only publishing queue triage with seven synthetic cases. Includes four unit tests and [GitHub Actions verification](https://github.com/dineshravichandiran/ops-toolkits/actions/workflows/app-operations-labs.yml).
