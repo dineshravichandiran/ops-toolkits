@@ -1,0 +1,27 @@
+name: Application operations labs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'apps-operations-labs/**'
+      - '.github/workflows/app-operations-labs.yml'
+permissions:
+  contents: read
+jobs:
+  demonstrations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: apps-operations-labs
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Simulate a partial rollout and verify both nodes after rollback
+        run: bash rollout.sh
+      - name: Classify seven fictional publishing jobs
+        run: python3 queue_check.py
+      - name: Verify queue decisions and edge cases
+        run: python3 -m unittest -v
